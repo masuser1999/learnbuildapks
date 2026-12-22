@@ -1,0 +1,340 @@
+{
+  "apps": [
+    {
+      "enabled": true,
+      "gmscore": {
+        "note": "Official GmsCore support patch: sign in through Reseam Keyring or through GmsCore. Not required on phones with Google Play services (Reseam 1.15.0 notes).",
+        "status": "optional"
+      },
+      "id": "youtube",
+      "name": "YouTube",
+      "package": "com.google.android.youtube",
+      "provider": "reseam-official",
+      "sources": {
+        "apkcube": {
+          "confirmed": true,
+          "url": "https://apkcube.com/youtube/com.google.android.youtube"
+        },
+        "apkmirror": {
+          "confirmed": true,
+          "url": "https://www.apkmirror.com/apk/google-inc/youtube/"
+        },
+        "apkpure": {
+          "confirmed": true,
+          "url": "https://apkpure.com/youtube-app/com.google.android.youtube/versions"
+        },
+        "uptodown": {
+          "confirmed": true,
+          "url": "https://youtube.en.uptodown.com/android/download"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "gmscore": {
+        "note": "No GmsCore support patch listed for Instagram in the official bundle checked on 2026-12-22.",
+        "status": "not required / not confirmed"
+      },
+      "id": "instagram",
+      "name": "Instagram",
+      "package": "com.instagram.android",
+      "provider": "reseam-official",
+      "sources": {
+        "apkcube": {
+          "confirmed": true,
+          "url": "https://apkcube.com/instagram/com.instagram.android"
+        },
+        "apkmirror": {
+          "confirmed": true,
+          "url": "https://www.apkmirror.com/apk/instagram/instagram-instagram/"
+        },
+        "apkpure": {
+          "confirmed": true,
+          "url": "https://apkpure.com/instagram-app/com.instagram.android/versions"
+        },
+        "uptodown": {
+          "confirmed": true,
+          "url": "https://instagram.en.uptodown.com/android/download"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "gmscore": {
+        "note": "Official GmsCore support patch: sign in through Reseam Keyring or through GmsCore. Reseam 1.15.0 lists Google login in Pinterest without GmsCore on phones with Google Play services.",
+        "status": "optional"
+      },
+      "id": "pinterest",
+      "name": "Pinterest",
+      "package": "com.pinterest",
+      "provider": "reseam-official",
+      "sources": {
+        "apkcube": {
+          "confirmed": true,
+          "url": "https://apkcube.com/pinterest/com.pinterest"
+        },
+        "apkmirror": {
+          "confirmed": true,
+          "note": "FiorenMas template example used a longer slug (pinterest-one-destination-for-a-world-of-inspiration); verify canonical page before enabling.",
+          "url": "https://www.apkmirror.com/apk/pinterest/pinterest/"
+        },
+        "apkpure": {
+          "confirmed": true,
+          "note": "Slug+package confirmed on apkpure.net AMP page; apkpure.com versions page not directly seen.",
+          "url": "https://apkpure.com/pinterest/com.pinterest/versions"
+        },
+        "uptodown": {
+          "confirmed": true,
+          "url": "https://pinterest.en.uptodown.com/android/download"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "gmscore": {
+        "note": "Official Sign in with Google patch uses Reseam Keyring; no GmsCore requirement stated in the bundle checked on 2026-12-22.",
+        "status": "not required / not confirmed"
+      },
+      "id": "reddit",
+      "name": "Reddit",
+      "package": "com.reddit.frontpage",
+      "provider": "reseam-official",
+      "sources": {
+        "apkcube": {
+          "confirmed": true,
+          "url": "https://apkcube.com/reddit/com.reddit.frontpage"
+        },
+        "apkmirror": {
+          "confirmed": true,
+          "url": "https://www.apkmirror.com/apk/redditinc/reddit/"
+        },
+        "apkpure": {
+          "confirmed": true,
+          "url": "https://apkpure.com/reddit-app/com.reddit.frontpage/versions"
+        },
+        "uptodown": {
+          "confirmed": true,
+          "url": "https://reddit-official-app.en.uptodown.com/android/download"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "gmscore": {
+        "note": "No GmsCore support patch listed for Twitter/X in the official bundle checked on 2026-12-22.",
+        "status": "not required / not confirmed"
+      },
+      "id": "twitter",
+      "name": "Twitter/X",
+      "package": "com.twitter.android",
+      "provider": "reseam-official",
+      "sources": {
+        "apkcube": {
+          "confirmed": true,
+          "url": "https://apkcube.com/x/com.twitter.android"
+        },
+        "apkmirror": {
+          "confirmed": true,
+          "url": "https://www.apkmirror.com/apk/x-corp/twitter/"
+        },
+        "apkpure": {
+          "confirmed": true,
+          "url": "https://apkpure.com/x-formerly-twitter/com.twitter.android/versions"
+        },
+        "uptodown": {
+          "confirmed": true,
+          "url": "https://twitter.en.uptodown.com/android/download"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "gmscore": {
+        "note": "Official GmsCore support patch: sign in through Reseam Keyring or through GmsCore. Not required on phones with Google Play services (Reseam 1.15.0 notes).",
+        "status": "optional"
+      },
+      "id": "youtube-music",
+      "name": "YouTube Music",
+      "package": "com.google.android.apps.youtube.music",
+      "provider": "reseam-official",
+      "sources": {
+        "apkcube": {
+          "confirmed": false,
+          "note": "URL not confirmed: only third-party posts quoting apkcube.com/youtube-music/com.google.android.apps.youtube.music were found; the page itself was not verified, and a similarly named Chromebook package (com.google.android.apps.youtube.music.pwa) exists. APKCUBE is skipped for this app until verified.",
+          "url": null
+        },
+        "apkmirror": {
+          "confirmed": true,
+          "url": "https://www.apkmirror.com/apk/google-inc/youtube-music/"
+        },
+        "apkpure": {
+          "confirmed": true,
+          "url": "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music/versions"
+        },
+        "uptodown": {
+          "confirmed": true,
+          "url": "https://youtube-music.en.uptodown.com/android/download"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "gmscore": {
+        "note": "madkarma-patches README: GmsCore support installs Google Photos alongside the original app and uses a separate Reseam GmsCore installation for sign-in.",
+        "status": "required for sign-in"
+      },
+      "id": "google-photos",
+      "name": "Google Photos",
+      "package": "com.google.android.apps.photos",
+      "provider": "madkarma",
+      "sources": {
+        "apkcube": {
+          "confirmed": true,
+          "url": "https://apkcube.com/google-photos/com.google.android.apps.photos"
+        },
+        "apkmirror": {
+          "confirmed": true,
+          "url": "https://www.apkmirror.com/apk/google-inc/photos/"
+        },
+        "apkpure": {
+          "confirmed": true,
+          "url": "https://apkpure.com/google-photos/com.google.android.apps.photos/versions"
+        },
+        "uptodown": {
+          "confirmed": true,
+          "url": "https://google-photos.en.uptodown.com/android/download"
+        }
+      },
+      "version_pin": "none upstream (madkarma lists no pinned version / any version). The build fails clearly for this app until a version rule is decided; it never patches an unpinned guess."
+    },
+    {
+      "enabled": false,
+      "gmscore": {
+        "note": "cossale-patches lists no GmsCore patch (checked 2026-12-22).",
+        "status": "not required / not confirmed"
+      },
+      "id": "proton-vpn",
+      "name": "Proton VPN",
+      "package": "ch.protonvpn.android",
+      "provider": "cossale",
+      "sources": {
+        "apkcube": {
+          "confirmed": true,
+          "url": "https://apkcube.com/proton-vpn-secure-fast-vpn/ch.protonvpn.android"
+        },
+        "apkmirror": {
+          "confirmed": true,
+          "url": "https://www.apkmirror.com/apk/proton-technologies-ag/protonvpn-secure-and-free-vpn/"
+        },
+        "apkpure": {
+          "confirmed": true,
+          "note": "Slug+package confirmed on APKPure; versions page not directly seen. Never use the outdated com.protonvpn.android listing.",
+          "url": "https://apkpure.com/proton-vpn-private-secure/ch.protonvpn.android/versions"
+        },
+        "uptodown": {
+          "confirmed": true,
+          "url": "https://protonvpn.en.uptodown.com/android/download"
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "gmscore": {
+        "note": "jasonwu1994 Gboard patches list no GmsCore requirement (checked 2026-12-22). Package Rename patch installs it alongside official Gboard by default.",
+        "status": "not required / not confirmed"
+      },
+      "id": "gboard",
+      "name": "Gboard",
+      "package": "com.google.android.inputmethod.latin",
+      "provider": "gboard-jasonwu",
+      "sources": {
+        "apkcube": {
+          "confirmed": true,
+          "url": "https://apkcube.com/gboard-the-google-keyboard/com.google.android.inputmethod.latin"
+        },
+        "apkmirror": {
+          "confirmed": true,
+          "url": "https://www.apkmirror.com/apk/google-inc/gboard/"
+        },
+        "apkpure": {
+          "confirmed": true,
+          "note": "Slug+package confirmed on m.apkpure.com / apkpure.net; main-host versions page not directly seen.",
+          "url": "https://apkpure.com/gboard-the-google-keyboard-app/com.google.android.inputmethod.latin/versions"
+        },
+        "uptodown": {
+          "confirmed": true,
+          "url": "https://gboard-go.en.uptodown.com/android/download"
+        }
+      }
+    }
+  ],
+  "project": {
+    "architecture": "arm64-v8a",
+    "channel": "stable",
+    "name": "learnbuildapks",
+    "owner": "masuser1999",
+    "patch_selection": "default",
+    "pilot": "Only YouTube is enabled. The other 8 apps stay disabled until Mad says: CONFIRMED, ENABLE ALL",
+    "private_repo": "masuser1999/learnbuildapks-private",
+    "public_repo": "masuser1999/learnbuildapks",
+    "root": false
+  },
+  "providers": {
+    "cossale": {
+      "bundle_name": "cossale-patches",
+      "group": "Reseam Community",
+      "homepage": "https://reseam.app/patches/community/cossale-patches/",
+      "index_url": "https://git.reseam.app/reseam-community/cossale-patches/releases/download/latest/patches.json",
+      "index_url_status": "verified live 2026-12-22 (latest stable 0.3.0)",
+      "kind": "reseam",
+      "label": "reseam-community/cossale-patches",
+      "license": "AGPL-3.0-or-later"
+    },
+    "gboard-jasonwu": {
+      "asset_pattern": "patches-*.mpp",
+      "bundle_name": "jasonwu1994 Gboard patches",
+      "github_repo": "jasonwu1994/Gboard-patches",
+      "group": "Morphe-JasonWu",
+      "homepage": "https://github.com/jasonwu1994/Gboard-patches",
+      "kind": "morphe",
+      "label": "Morphe + jasonwu1994/Gboard-patches",
+      "license": "GPL-3.0"
+    },
+    "madkarma": {
+      "bundle_name": "madkarma-patches",
+      "group": "Reseam Community",
+      "homepage": "https://git.reseam.app/reseam-community/madkarma-patches",
+      "index_url": "https://git.reseam.app/reseam-community/madkarma-patches/releases/download/latest/patches.json",
+      "kind": "reseam",
+      "label": "reseam-community/madkarma-patches",
+      "license": "see upstream repository",
+      "notes": "Upstream README says some madkarma patches depend on removePairip from the official Reseam bundle. Whether the Google Photos default patches need that dependency is NOT yet verified; verify from the bundle catalog before enabling Google Photos. Do not add the official bundle silently.",
+      "index_url_status": "verified live 2026-12-22 (latest stable 1.22.0; dev prereleases present and filtered out). The GitHub patches.json URL from the upstream README returned 404 when checked."
+    },
+    "reseam-official": {
+      "bundle_name": "Reseam official patches",
+      "group": "Reseam Official",
+      "homepage": "https://reseam.app/patches",
+      "index_url": "https://cdn.reseam.app/patches/patches.json",
+      "kind": "reseam",
+      "label": "Reseam Official",
+      "license": "AGPL-3.0",
+      "index_url_status": "verified live 2026-12-22 (latest stable 1.23.2); index carries no patch catalog, so the pinned stock version is read from the bundle with the Reseam CLI in the private build"
+    }
+  },
+  "source_notes": {
+    "apkcube": "Fallback 3.",
+    "apkmirror": "Fallback 1.",
+    "apkpure": "Primary download source.",
+    "cache": "Verified stock APK from the private repo's GitHub Actions cache, keyed by package + exact version + arm64-v8a. Cached only after verification. Never committed, never published.",
+    "excluded": "No Google Play (cannot reliably fetch exact pinned old versions in Actions) and no F-Droid (does not host 8 of the 9 apps). No other APK sites. No Cloudflare/bot-check bypass tools: if a source blocks the request, the exact reason is logged and the next source is tried.",
+    "uptodown": "Fallback 2."
+  },
+  "source_order": [
+    "cache",
+    "apkpure",
+    "apkmirror",
+    "uptodown",
+    "apkcube"
+  ]
+}
