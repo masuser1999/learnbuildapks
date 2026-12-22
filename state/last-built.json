@@ -1,1 +1,8 @@
-{"apps":{}}
+{
+  "apps": {
+    "youtube": {
+      "bundle_version": "1.23.2",
+      "stock_version": null
+    }
+  }
+}
